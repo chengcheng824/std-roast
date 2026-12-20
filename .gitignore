@@ -9,3 +9,4 @@ cmake-build-*/
 *.app
 t.txt
 .shame_log.json
+install.bat
