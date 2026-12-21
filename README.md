@@ -23,4 +23,5 @@ Because judging your code should be done with maximum performance and zero garba
 ```bash
 curl -sSL https://raw.githubusercontent.com/chengcheng824/std-roast/main/install.sh | bash
 
+## Building
 Tip: figure out how to compile it yourself (since is isn't the official version yet)
