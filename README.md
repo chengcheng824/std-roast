@@ -21,4 +21,4 @@ Because judging your code should be done with maximum performance and zero garba
 ### 1. Install the binary (One-liner)
 
 ```bash
-curl -sSL https://raw.githubusercontent.com/YOUR_USERNAME/std-roast/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/chengcheng824/std-roast/main/install.sh | bash
